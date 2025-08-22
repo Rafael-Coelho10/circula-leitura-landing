@@ -13,7 +13,7 @@ export default function HeroSection() {
           poster="/images/fundo-hero-poster.jpg" // <-- ADICIONE ESTA LINHA
           className="w-full h-full object-cover"
         >
-          <source src="/videos/fundo-hero.mp4" type="video/mp4" />
+          <source src="/videos/circula.mp4" type="video/mp4" />
           Seu navegador não suporta vídeos em HTML5.
         </video>
         
