@@ -3,24 +3,23 @@ import { BookOpen, Heart, Users, MapPin } from "lucide-react";
 
 export default function HeroSection() {
   return (
-    <section className="relative min-h-screen flex items-center">
-      {/* Background Image */}
+     <section className="relative min-h-screen flex items-center overflow-hidden">
       <div className="absolute inset-0 z-0">
-  {/* Vídeo de Fundo */}
-  <video
-    autoPlay
-    loop
-    muted
-    playsInline
-    className="w-full h-full object-cover"
-  >
-    <source src="/videos/circula.mp4" type="video/mp4" />
-    Seu navegador não suporta vídeos em HTML5.
-  </video>
-  
-  {/* Overlay escuro para garantir a legibilidade do texto */}
-  <div className="absolute inset-0 bg-gradient-to-r from-green-900/80 via-green-800/70 to-emerald-900/60"></div>
-</div>
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          poster="/images/fundo-hero-poster.jpg" // <-- ADICIONE ESTA LINHA
+          className="w-full h-full object-cover"
+        >
+          <source src="/videos/fundo-hero.mp4" type="video/mp4" />
+          Seu navegador não suporta vídeos em HTML5.
+        </video>
+        
+        <div className="absolute inset-0 bg-gradient-to-r from-green-900/80 via-green-800/70 to-emerald-900/60"></div>
+      </div>
+
 
       <div className="max-w-7xl mx-auto px-6 lg:px-8 py-24 relative z-10">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
